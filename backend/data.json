@@ -1,0 +1,97 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin",
+      "email": "admin@techfest.edu",
+      "password": "$2a$10$Sj5sUQv/QoEr6tEoXLQ1Q.onxusFLzBqw3K4Fm83SmWgCfVK/uR0a",
+      "role": "admin",
+      "dept": "Administration",
+      "created_at": "2026-04-16T17:43:52.867Z"
+    },
+    {
+      "id": 2,
+      "name": "Priya Patel",
+      "email": "priya@college.edu",
+      "password": "$2a$10$riGo7qxwl0dO2kkHqNAqAenT4xyqQ.FjASy/mcslssgJ8V/I9etyC",
+      "role": "student",
+      "dept": "Computer Science & Engineering",
+      "created_at": "2026-04-16T17:48:05.470Z"
+    },
+    {
+      "id": 3,
+      "name": "balaji",
+      "email": "balaji@gmail.com",
+      "password": "$2a$10$ps62ww9pcMKgcAB6uAdpz.rQrN4u8T1CyfitakrqdZXKRfkijTwYi",
+      "role": "student",
+      "dept": "Computer Science & Engineering",
+      "created_at": "2026-04-16T17:54:09.469Z"
+    },
+    {
+      "id": 4,
+      "name": "jaswanth surya",
+      "email": "kjaswantsurya@gmail.com",
+      "password": "$2a$10$MlBopVUYjs/S0yfpzATIZeQpTo62A7.LgYyq.doe1BtfMmrD5t34W",
+      "role": "student",
+      "dept": "Computer Science & Engineering",
+      "created_at": "2026-04-17T04:11:34.976Z"
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "name": "TechFest 2026 — Code & Create",
+      "department": "Department of Computer Science & Engineering",
+      "date": "Saturday, 26 April 2026 · 10:00 AM – 6:00 PM",
+      "venue": "Auditorium Hall A, Main Campus, Block C",
+      "price": 199,
+      "total_tickets": 100,
+      "available_tickets": 96
+    },
+    {
+      "id": 2,
+      "name": "Tantraz 2026",
+      "department": "Department of Computer Science & Engineering",
+      "date": "Saturday, 26 May 2026 · 10:00 AM – 6:00 PM",
+      "venue": "Convention Hall, Vel Tech University",
+      "price": 100,
+      "total_tickets": 200,
+      "available_tickets": 200
+    }
+  ],
+  "bookings": [
+    {
+      "id": 1,
+      "user_id": 2,
+      "event_id": 1,
+      "tickets": 2,
+      "total_amount": 398,
+      "booking_ref": "TKT-61712099",
+      "status": "confirmed",
+      "booked_at": "2026-04-16T17:48:32.104Z"
+    },
+    {
+      "id": 2,
+      "user_id": 4,
+      "event_id": 1,
+      "tickets": 1,
+      "total_amount": 199,
+      "booking_ref": "TKT-99186379",
+      "status": "confirmed",
+      "booked_at": "2026-04-17T04:13:06.382Z"
+    },
+    {
+      "id": 3,
+      "user_id": 4,
+      "event_id": 1,
+      "tickets": 1,
+      "total_amount": 199,
+      "booking_ref": "TKT-02755761",
+      "status": "confirmed",
+      "booked_at": "2026-04-17T05:12:35.763Z"
+    }
+  ],
+  "nextUserId": 5,
+  "nextBookingId": 4,
+  "nextEventId": 3
+}
